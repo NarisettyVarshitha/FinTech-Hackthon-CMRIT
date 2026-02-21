@@ -1,0 +1,4 @@
+project_id = "xeixfzauxhrnlewfetmf"
+
+[functions.get-kyc-data]
+verify_jwt = false

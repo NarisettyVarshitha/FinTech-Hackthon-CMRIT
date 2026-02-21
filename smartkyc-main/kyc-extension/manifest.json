@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "SmartKYC AutoFill",
+  "version": "1.0",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.lovable.app/*", "<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
